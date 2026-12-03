@@ -1,0 +1,74 @@
+<UIElements name="Menus">
+  <UIElement name="ArrowArcStudio" mouseevents="1" cursor="1" controller_input="0" events_exclusive="0">
+    <GFx file="ArrowArcStudio.gfx" layer="61">
+      <Constraints>
+        <Align mode="fullscreen" scale="1" />
+      </Constraints>
+    </GFx>
+    <variables>
+      <variable name="txt_color" varname="txt_color" type="string" />
+      <variable name="txt_status" varname="txt_status" type="string" />
+      <variable name="txt_in_len" varname="txt_in_len" type="string" />
+      <variable name="txt_in_thk" varname="txt_in_thk" type="string" />
+      <variable name="txt_in_off" varname="txt_in_off" type="string" />
+      <variable name="txt_in_alp" varname="txt_in_alp" type="string" />
+      <variable name="txt_dot_sz" varname="txt_dot_sz" type="string" />
+      <variable name="txt_out_len" varname="txt_out_len" type="string" />
+      <variable name="txt_out_off" varname="txt_out_off" type="string" />
+    </variables>
+    <MovieClips>
+      <MovieClip name="PvBg" instancename="pv_bg" />
+      <MovieClip name="Btn_bg_1" instancename="bg_1" />
+      <MovieClip name="Btn_bg_2" instancename="bg_2" />
+      <MovieClip name="Btn_bg_3" instancename="bg_3" />
+      <MovieClip name="PvOl_in_t" instancename="pv_ol_in_t" />
+      <MovieClip name="PvOl_in_b" instancename="pv_ol_in_b" />
+      <MovieClip name="PvOl_in_l" instancename="pv_ol_in_l" />
+      <MovieClip name="PvOl_in_r" instancename="pv_ol_in_r" />
+      <MovieClip name="PvOl_dot" instancename="pv_ol_dot" />
+      <MovieClip name="PvOl_out_t" instancename="pv_ol_out_t" />
+      <MovieClip name="PvOl_out_b" instancename="pv_ol_out_b" />
+      <MovieClip name="PvOl_out_l" instancename="pv_ol_out_l" />
+      <MovieClip name="PvOl_out_r" instancename="pv_ol_out_r" />
+      <MovieClip name="Pv_in_t" instancename="pv_in_t" />
+      <MovieClip name="Pv_in_b" instancename="pv_in_b" />
+      <MovieClip name="Pv_in_l" instancename="pv_in_l" />
+      <MovieClip name="Pv_in_r" instancename="pv_in_r" />
+      <MovieClip name="Pv_dot" instancename="pv_dot" />
+      <MovieClip name="Pv_out_t" instancename="pv_out_t" />
+      <MovieClip name="Pv_out_b" instancename="pv_out_b" />
+      <MovieClip name="Pv_out_l" instancename="pv_out_l" />
+      <MovieClip name="Pv_out_r" instancename="pv_out_r" />
+      <MovieClip name="Btn_color_1" instancename="color_1" />
+      <MovieClip name="Btn_color_2" instancename="color_2" />
+      <MovieClip name="Btn_color_3" instancename="color_3" />
+      <MovieClip name="Btn_color_4" instancename="color_4" />
+      <MovieClip name="Btn_color_5" instancename="color_5" />
+      <MovieClip name="Btn_color_6" instancename="color_6" />
+      <MovieClip name="Btn_color_7" instancename="color_7" />
+      <MovieClip name="Btn_color_8" instancename="color_8" />
+      <MovieClip name="Btn_in_show_0" instancename="in_show_0" />
+      <MovieClip name="Btn_in_show_1" instancename="in_show_1" />
+      <MovieClip name="Btn_outline_0" instancename="outline_0" />
+      <MovieClip name="Btn_outline_1" instancename="outline_1" />
+      <MovieClip name="Btn_dot_0" instancename="dot_0" />
+      <MovieClip name="Btn_dot_1" instancename="dot_1" />
+      <MovieClip name="Btn_out_0" instancename="out_0" />
+      <MovieClip name="Btn_out_1" instancename="out_1" />
+      <MovieClip name="Btn_traj_off" instancename="traj_off" />
+      <MovieClip name="Btn_traj_solid" instancename="traj_solid" />
+      <MovieClip name="Btn_traj_dashed" instancename="traj_dashed" />
+      <MovieClip name="Btn_tgt_0" instancename="tgt_0" />
+      <MovieClip name="Btn_tgt_1" instancename="tgt_1" />
+      <MovieClip name="Btn_dist_0" instancename="dist_0" />
+      <MovieClip name="Btn_dist_1" instancename="dist_1" />
+      <MovieClip name="Btn_sway_0" instancename="sway_0" />
+      <MovieClip name="Btn_sway_1" instancename="sway_1" />
+    </MovieClips>
+    <events>
+      <event name="OnBtn" fscommand="onBtn" desc="Crosshair studio button click">
+        <param name="Id" type="string" />
+      </event>
+    </events>
+  </UIElement>
+</UIElements>

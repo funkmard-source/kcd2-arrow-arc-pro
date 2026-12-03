@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<rpg_params version="1">
+		<rpg_param rpg_param_key="AimPainlessDelay" rpg_param_value="30" />
+	</rpg_params>
+</database>

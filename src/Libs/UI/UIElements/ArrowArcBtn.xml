@@ -1,0 +1,14 @@
+<UIElements name="Menus">
+  <UIElement name="ArrowArcBtn" mouseevents="1" cursor="1" controller_input="0" events_exclusive="0">
+    <GFx file="ArrowArcBtn.gfx" layer="60">
+      <Constraints>
+        <Align mode="fullscreen" scale="1" />
+      </Constraints>
+    </GFx>
+    <events>
+      <event name="OnBtn" fscommand="onBtn" desc="Open crosshair studio panel">
+        <param name="Id" type="string" />
+      </event>
+    </events>
+  </UIElement>
+</UIElements>

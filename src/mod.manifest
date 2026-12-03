@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+  <info>
+    <name>Arrow Arc Pro</name>
+    <modid>arrow_arc</modid>
+    <description>Real-physics parabolic trajectory, Valorant-style customizable 3D impact crosshair with target highlight, player-only zero aim sway, and a native Exclusive Fullscreen KCD2-styled Scaleform mouse settings panel.</description>
+    <author>inkcrow + Arrow Arc Pro Contributors</author>
+    <version>2.7.2</version>
+    <created_on>2026-12-03</created_on>
+    <modifies_level>false</modifies_level>
+    <dependencies>
+    </dependencies>
+  </info>
+  <supports>
+    <version>1.*</version>
+  </supports>
+</kcd_mod>

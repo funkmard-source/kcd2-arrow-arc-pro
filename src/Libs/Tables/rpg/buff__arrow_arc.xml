@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<buffs version="1">
+		<buff buff_class_id="15" buff_exclusivity_id="1" buff_id="a7f3c910-4b2e-4d8a-9c61-7e5a0b2d4f11" buff_lifetime_id="0" buff_name="arrow_arc_steady_aim" buff_params="was*0,ard=0" buff_ui_type_id="1" buff_ui_visibility_id="0" duration="-1" icon_id="0" implementation="Cpp:Constant" is_persistent="false" />
+	</buffs>
+</database>
