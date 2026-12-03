@@ -1,6 +1,5 @@
--- 游戏内无畏契约式准星调教面板（按 F8 开启/关闭，实时屏幕中央预览，零前置 Mod）
--- 热键：F8 开关面板 | F6/F7 上下选项目 | F9/F10 减小/增大 | F11 导出配置到 kcd.log
--- 注意：CryEngine System.DrawText 仅支持纯 ASCII，因此面板文本使用简洁英文标签。
+-- 键盘备用准星设置面板（F8 开关，CryEngine DrawText 渲染，仅支持 ASCII）
+-- 按键：F8 开关 | F6/F7 切换项目 | F9/F10 调整数值 | F11 写入配置到 kcd.log
 
 local cam = ArrowArc.cam
 local log = ArrowArc.log

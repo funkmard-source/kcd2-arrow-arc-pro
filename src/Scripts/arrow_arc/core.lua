@@ -1,4 +1,4 @@
--- arrow_arc v2.3.0 地基：共享状态表、日志、guard、向量池、无畏契约准星配置校验
+-- 基础模块：共享状态表、日志、安全调用、向量池、准星配置校验
 
 local sqrt, acos, floor = math.sqrt, math.acos, math.floor
 local fmt = string.format

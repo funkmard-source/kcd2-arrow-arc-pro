@@ -1,8 +1,8 @@
--- arrow_arc v2.0.0: KCD2 弓 / 弩 / 火枪 预测抛物线 + 强化 3D 落点准星 + 玩家专属零抖动
--- 入口文件（Scripts/Mods/arrow_arc.lua）
+-- arrow_arc v1.0.1: KCD2 弓 / 弩 / 火枪弹道抛物线、3D 落点准星与玩家去抖动入口
+-- 路径: Scripts/Mods/arrow_arc.lua
 
 ArrowArc = ArrowArc or {}
-ArrowArc.version = "2.7.2"
+ArrowArc.version = "1.0.1"
 
 local MODULES = { "config", "core", "sway", "livecfg", "aim", "weapon", "render", "menu", "studio_ui", "commands" }
 local USER_DIR = "scripts/arrow_arc/user/"

@@ -1,5 +1,5 @@
--- 实时热重载模块：每 0.5 秒检查一次散落文件 scripts/arrow_arc/live_cfg.txt
--- 鼠标在「无畏契约准星面板」里每点一下按钮或拖一下滑块，游戏内准星 0.5 秒内自动同步，无需重启！
+-- 外部配置热加载模块：定时检查散落文件 scripts/arrow_arc/live_cfg.txt
+-- 运行保存脚本生成 live_cfg.txt 后自动同步到内存，重启后也会自动读取
 
 local log = ArrowArc.log
 local syncSway = ArrowArc.syncSway

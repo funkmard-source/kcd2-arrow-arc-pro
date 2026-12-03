@@ -1,18 +1,14 @@
 #!/usr/bin/env python3
 """
-Generate native KCD2 Scaleform GFx 3.3.94 (CFX v8 / SWF8) UI elements for Arrow Arc Pro v2.7.2:
+Generate KCD2 Scaleform GFx 3.3.94 (CFX v8 / SWF8) UI files for Arrow Arc Pro v1.0.1:
   1. Libs/UI/ArrowArcBtn.gfx + Libs/UI/UIElements/ArrowArcBtn.xml
-     - Top-left ESC pause menu button ('准星设置') using Warhorse Studios' native
-       3-piece gilded heraldic filigree banner (menu_selector_big_left/middle/right.dds).
+     - Top-left ESC pause menu button using KCD2's built-in 3-piece selector textures.
   2. Libs/UI/ArrowArcStudio.gfx + Libs/UI/UIElements/ArrowArcStudio.xml
-     - Left-side native KCD2 medieval dark-gold crosshair settings panel featuring:
-       * Persistent active-state highlighting on ALL toggles ('关'/'开'), trajectory selector
-         ('关'/'实线'/'虚线'), preview backdrop ('暗'/'亮'/'草'), and 8 color swatches —
-         active option stays illuminated in full KCD2 gilded filigree (Frame 4/5) with zero
-         redundant separate status text!
-       * Razor-sharp 2-column layout (OX+248..OX+500 aligned across every single control row).
-       * Official Warhorse Studios DDS textures via Tag 1009 (titleOrnament, tooltip_separator,
-         menu_hint_line, photomode_menu_background, menu_selector_*, dice_frame*).
+     - Left-side crosshair and ballistics settings panel:
+       * Persistent active-state highlights on toggles, trajectory modes, preview backgrounds,
+         and color swatches (Frame 4/5, single DefineEditText tinted via CXFORMWITHALPHA).
+       * 2-column layout (OX+248..OX+500 aligned across control rows).
+       * References KCD2's built-in DDS textures via Tag 1009 without bundling game assets.
 """
 import pathlib
 import struct
@@ -27,7 +23,7 @@ SWATCH_HEXES = [
     "#FF3829", "#FF4FD8", "#FF9900", "#A8FF00",
 ]
 
-# Native KCD2 Medieval Obsidian & Antique-Gold Palette
+# UI color palette (dark background + KCD2 gold text/borders)
 COL_PANEL_BG    = "#0D0B09"
 COL_ROW_ALT     = "#1B1611"
 COL_VAL_BG      = "#090806"
@@ -964,7 +960,7 @@ I18N = {
 
 
 # ---------------------------------------------------------------------------
-# 1. ArrowArcBtn.gfx — Top-Left Native KCD2 Heraldic Filigree Pause Button
+# 1. ArrowArcBtn.gfx — Top-Left ESC Pause Button
 # ---------------------------------------------------------------------------
 def build_btn_gfx(lang: str = "zh", out_ui: pathlib.Path = OUT_UI):
     s = I18N[lang]
@@ -1000,7 +996,7 @@ def build_btn_gfx(lang: str = "zh", out_ui: pathlib.Path = OUT_UI):
 
 
 # ---------------------------------------------------------------------------
-# 2. ArrowArcStudio.gfx — Native KCD2 Filigree Crosshair Studio (Left Side)
+# 2. ArrowArcStudio.gfx — Left-Side Crosshair Settings Panel
 # ---------------------------------------------------------------------------
 def build_studio_gfx(lang: str = "zh", out_ui: pathlib.Path = OUT_UI):
     s = I18N[lang]
@@ -1014,13 +1010,13 @@ def build_studio_gfx(lang: str = "zh", out_ui: pathlib.Path = OUT_UI):
         1920, 1080, fps=30
     )
 
-    # Panel backdrop + Warhorse sidebar gradient + weathered gold top/bottom lines
+    # Panel backdrop + gradient + top/bottom divider lines
     swf.add_rect(OX, OY, W, H, COL_PANEL_BG, alpha=232, border_hex=COL_FRAME, border_alpha=200, border_px=1.0)
     swf.add_image("pm_bg", OX + 1, OY + 1, W - 2, H - 2, cxform=CX_BG_SOFT)
     swf.add_image("hline", OX + 4, OY + 2, W - 8, 10)
     swf.add_image("hline", OX + 4, OY + H - 12, W - 8, 10)
 
-    # Header with golden Bohemian acanthus scroll
+    # Header with KCD2 title ornament
     swf.add_image("title_o", OX + 14, OY + 15, 72, 36, cxform=(256, 250, 225, 240))
     swf.add_text(OX + 94, OY + 20, 290, 28, s["title"], size_px=18.5, color_hex=COL_GOLD)
     swf.add_filigree_button(
@@ -1191,7 +1187,7 @@ def build_all(lang: str = "zh", out_ui: pathlib.Path = OUT_UI):
     (out_ui / "UIElements").mkdir(parents=True, exist_ok=True)
     build_btn_gfx(lang=lang, out_ui=out_ui)
     build_studio_gfx(lang=lang, out_ui=out_ui)
-    print(f"Generated native KCD2 filigree Scaleform UI assets ({lang}) in {out_ui}")
+    print(f"Generated Scaleform UI files ({lang}) in {out_ui}")
 
 
 def main():

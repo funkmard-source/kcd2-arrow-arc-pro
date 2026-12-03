@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build, verify, and package Arrow Arc Pro v2.7.2 (BOTH ZH & EN editions) for KCD2.
+Build, verify, and package Arrow Arc Pro v1.0.1 (BOTH ZH & EN editions) for KCD2.
 Zero external Python dependencies (Python 3.8+ standard library only).
 
 Usage:
@@ -19,7 +19,7 @@ import zipfile
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC_DIR   = REPO_ROOT / "src"
 OUT_DIR   = REPO_ROOT / "release"
-VERSION   = "2.7.2"
+VERSION   = "1.0.1"
 
 sys.path.insert(0, str(REPO_ROOT / "tools"))
 import build_scaleform_ui
@@ -138,32 +138,32 @@ def build_edition(lang: str, install_dir: pathlib.Path = None):
             bat_name = "Save_InGame_Crosshair.bat"
             shutil.copy2(REPO_ROOT / "tools" / bat_name, stage / bat_name)
             (stage / "README_INSTALL.txt").write_text(
-                f"Arrow Arc Pro v{VERSION} (English UI) - Quick Install\r\n"
+                f"Arrow Arc Pro v{VERSION} (English UI) - Install\r\n"
                 "============================================================\r\n"
-                "1. Extract the 'arrow_arc' folder into your game's Mods directory:\r\n"
+                "1. Extract the 'arrow_arc' folder to your game's Mods folder:\r\n"
                 "   <KingdomComeDeliverance2>\\Mods\\arrow_arc\\\r\n"
-                "   (Verify it contains mod.manifest, mod.cfg, and Data\\arrow_arc.pak)\r\n\r\n"
-                "2. Launch the game, load a save, press ESC, and click the top-left\r\n"
-                "   'Crosshair' filigree button to open the live settings panel.\r\n\r\n"
-                "3. To keep your custom crosshair across restarts:\r\n"
-                "   Click 'Save Config' in-game -> exit KCD2 -> double-click\r\n"
-                "   'Save_InGame_Crosshair.bat' (no Python required).\r\n",
+                "   (Make sure mod.manifest, mod.cfg, and Data\\arrow_arc.pak are inside.)\r\n\r\n"
+                "2. In game, press ESC and click 'Crosshair' at the top-left\r\n"
+                "   to adjust crosshair, trajectory, and aim sway settings.\r\n\r\n"
+                "3. To keep your settings after restarting the game:\r\n"
+                "   Click 'Save Config' in the panel, then double-click\r\n"
+                "   'Save_InGame_Crosshair.bat' (works after exit or while Alt-Tabbed; no Python needed).\r\n",
                 encoding="utf-8",
             )
         else:
             bat_name = "保存游戏内准星.bat"
             shutil.copy2(REPO_ROOT / "tools" / bat_name, stage / bat_name)
             (stage / "README_安装说明.txt").write_text(
-                f"Arrow Arc Pro v{VERSION}（简体中文界面）- 快速安装说明\r\n"
+                f"Arrow Arc Pro v{VERSION}（中文界面）- 安装说明\r\n"
                 "============================================================\r\n"
-                "1. 将整个 arrow_arc 文件夹解压复制到游戏目录的 Mods 文件夹内：\r\n"
+                "1. 将 arrow_arc 文件夹解压放到游戏目录的 Mods 文件夹下：\r\n"
                 "   <KingdomComeDeliverance2>\\Mods\\arrow_arc\\\r\n"
-                "   （确认路径下有 mod.manifest、mod.cfg 和 Data\\arrow_arc.pak）\r\n\r\n"
-                "2. 启动游戏进入存档，按 ESC 暂停 -> 点击左上角「准星设置」打开面板。\r\n"
-                "   全程鼠标点击调节，修改实时生效，面板顶部提供 2x 实时准星预览。\r\n\r\n"
-                "3. 永久保存自定义准星：\r\n"
-                "   在游戏内点「保存配置」-> 退出游戏 -> 双击本目录内的「保存游戏内准星.bat」\r\n"
-                "   即可永久生效（纯 Windows PowerShell 实现，无需安装 Python）。\r\n",
+                "   （确认里面有 mod.manifest、mod.cfg 和 Data\\arrow_arc.pak）\r\n\r\n"
+                "2. 进游戏按 ESC 暂停，点击左上角「准星设置」打开面板。\r\n"
+                "   所有参数鼠标直接调，改完立即生效。\r\n\r\n"
+                "3. 重启游戏后保留配置：\r\n"
+                "   在面板点「保存配置」，然后双击本目录里的「保存游戏内准星.bat」即可\r\n"
+                "   （切出游戏或退游戏后都可以直接运行，不需要安装 Python）。\r\n",
                 encoding="utf-8",
             )
 

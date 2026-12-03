@@ -1,4 +1,4 @@
--- arrow_arc v2.7.2 default configuration
+-- arrow_arc v1.0.1 default configuration
 -- Angular pixel scaling works uniformly across 1080p, 1440p, 4K, and ultrawide displays
 
 ArrowArc.cfg = {
